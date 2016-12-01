@@ -15,13 +15,13 @@ RoboFood is an Mobile Android App where we can buy food through our cellphone. T
 	Dates: Start at Nov 26 2016
 
 # App Structure
-*	Home Interface
+*	Home Interface:
 Screen to login and have access to the application
 
-*	Product Interface
+*	Product Interface:
 Where the products are listed, you can to add any product of the interface, after that, you can handle your cart, remove or add the quantity to your order, see the Price total that you going to pay, etc.
 	
-*	Payment Interface
+*	Payment Interface:
 		Space of the application where you do the pay. In this phase of the application, the only way to pay is having hundred percent of discount; you need the coupon code showed below.
 
 # How to use it:
