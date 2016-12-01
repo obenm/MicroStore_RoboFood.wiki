@@ -28,7 +28,7 @@ Where the products are listed, you can to add any product of the interface, afte
 	If you want to use the app, you will need to have this data:
 *	Home Interface Login:
 		User: root
-		* Password: 1234
+		Password: 1234
 
 *	Payment Interface:
-		* Coupon Code: GRATIS8
+		Coupon Code: GRATIS8
